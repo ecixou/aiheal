@@ -1,5 +1,6 @@
 .env
 .venv/
+.claude-context.md
 __pycache__/
 *.pyc
 artifacts/
