@@ -4,6 +4,8 @@
 
 **GitHub-native self-healing CI with AI triage and a human-in-the-loop gate.**
 
+Built by [ECIX](https://ecix.ee/): DevSecOps consulting, hardened Kubernetes and AI agents that stay inside guardrails.
+
 Six scanners find issues. An AI triages them. You click Approve. Another AI proposes the fix and opens a PR. The application code is off-limits — AI only touches `Dockerfile`, `docker-compose.yml`, and `.github/workflows/*`.
 
 The repo ships with a small Go login API as a demo target. Break the Dockerfile, push, and watch the pipeline heal it.
@@ -67,7 +69,7 @@ What you will see, in order:
 - You click Approve.
 - `aiheal-showcase` workflow opens a PR with a heal: multi-stage build, non-root user, pinned base image, plus an `artifacts/heal_history/<run_id>.json` memory record.
 
-![approval gate screenshot placeholder](docs/images/approval-gate.png)
+![GitHub's "Review pending deployments" dialog: the human approval gate before the AI heal runs](docs/images/approval-gate.png)
 
 ## Architecture
 
@@ -167,3 +169,5 @@ A minimal Go login API (`register`, `login`, `me`, `users`) with Postgres. Endpo
 ## License
 
 Apache License 2.0 — see [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+Maintained by [ECIX](https://ecix.ee/).
