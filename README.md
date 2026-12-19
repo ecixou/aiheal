@@ -4,7 +4,7 @@
 
 **GitHub-native self-healing CI with AI triage and a human-in-the-loop gate.**
 
-Built by [ECIX](https://ecix.ee/): DevSecOps consulting, hardened Kubernetes and AI agents that stay inside guardrails.
+Built by [ECIX](https://ecix.ee/): DevSecOps consulting, hardened Kubernetes and AI agents that stay inside guardrails. See also [NimbAI](https://github.com/ecixou/nimbai) (read-only AWS & GCP infrastructure auditor) and [fixed-price cloud audits](https://ecix.ee/audit/).
 
 Six scanners find issues. An AI triages them. You click Approve. Another AI proposes the fix and opens a PR. The application code is off-limits — AI only touches `Dockerfile`, `docker-compose.yml`, and `.github/workflows/*`.
 
@@ -39,7 +39,7 @@ This repo is the minimum viable architecture for doing it safely:
 
 ```bash
 # 1. fork + clone
-gh repo fork mosidze/aiheal --clone && cd aiheal
+gh repo fork ecixou/aiheal --clone && cd aiheal
 
 # 2. secrets (Groq example — get a free key at console.groq.com)
 gh secret set AI_API_KEY   --body "gsk_..."
